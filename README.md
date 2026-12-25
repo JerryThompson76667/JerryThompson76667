@@ -1,16 +1,33 @@
-## Hi there 👋
+# Good morning, I'm JerryThompson76667 🎨
 
-<!--
-**JerryThompson76667/JerryThompson76667** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small tools, big plans. Site reliability engineer.
 
-Here are some ideas to get you started:
+> Hello world! Systems programmer — coffee — conversational Finnish 🎧 ⌨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `Scala` · `C++ & Python` · `R` · `Swift` · `C & Linux`
+
+### Who am I
+
+- 📍 Based in Mexico City
+- 🔭 Currently building a browser extension
+
+### Away from the keyboard
+
+- Never far from kernel hacking
+- Collecting hobbies faster than time
+
+### Languages
+
+- Learning Mandarin
+
+### Currently
+
+- 🔨 Building a small CLI tool
+- 🧪 Exploring APIs
+- 📚 Learning JavaScript and Python
+
+_Cheers!_
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
